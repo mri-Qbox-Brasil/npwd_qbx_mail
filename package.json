@@ -37,7 +37,7 @@
     "watch:nui": "esbuild src/index.tsx --outdir=dist/html --watch --target=es6 --bundle --loader:.png=dataurl"
   },
   "dependencies": {
-    "esbuild": "^0.19.11",
+    "esbuild": "^0.28.1",
     "eslint": "^8.56.0",
     "file-loader": "^6.2.0",
     "i18next": "^23.7.16",
